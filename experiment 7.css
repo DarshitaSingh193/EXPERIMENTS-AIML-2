@@ -1,0 +1,40 @@
+.outer{
+    border: 1px solid black;
+    margin:  auto;
+    padding: 10px;
+    height: 200px;
+}
+
+.outer h3{
+    text-align: center;
+    background-color: gray;
+    padding: 10px;
+    margin: auto;
+}
+
+.highlight{
+    display: inline;
+    color: red;
+}
+
+.first{
+    display: inline-block;
+    background-color: lightblue;
+    padding: 6px 12px;
+    text-decoration: none;
+    margin-right: 4px;
+    border: 1px solid lightblue;
+}
+
+.second{
+    display: inline;
+    float: left;
+    background-color: yellow;
+    padding: 6px 12px;
+    text-decoration: none;
+    margin-right:4px;
+}
+
+.clear{
+    clear: both;
+}
