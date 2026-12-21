@@ -1,40 +1,43 @@
 .outer{
     border: 1px solid black;
-    margin:  auto;
+    margin: 20px auto;
     padding: 10px;
     height: 200px;
 }
-
 .outer h3{
+    display: block;
     text-align: center;
-    background-color: gray;
+    background-color: grey;
     padding: 10px;
-    margin: auto;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 15px;
 }
-
 .highlight{
     display: inline;
     color: red;
 }
-
-.first{
+.inline-block{
+    margin-bottom: 10px;
+}
+.inline-block a{
     display: inline-block;
-    background-color: lightblue;
-    padding: 6px 12px;
+    background-color: aqua;
+    color: darkblue;
     text-decoration: none;
+    padding: 6px 12px;
     margin-right: 4px;
-    border: 1px solid lightblue;
+    font-size: 15px;
 }
-
-.second{
-    display: inline;
+.float a{
     float: left;
-    background-color: yellow;
+    background-color: lightgreen;
+    color: darkgreen;
     padding: 6px 12px;
     text-decoration: none;
-    margin-right:4px;
+    margin-right: 6px;
+    font-size: 15px;
 }
-
 .clear{
     clear: both;
 }
